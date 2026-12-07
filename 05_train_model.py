@@ -14,7 +14,7 @@ w = 0.0
 b = 0.0
 
 # Hyperparameters
-learning_rate = 0.1
+learning_rate = 1.0
 epochs = 1000
 
 loss_history = []
