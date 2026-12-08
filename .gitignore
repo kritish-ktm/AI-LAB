@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pth
+*.pt
+*.npz
+*.safetensors
+*.gguf
+09_research_dataset.txt
+09_research_metadata.json
+.ipynb_checkpoints/
