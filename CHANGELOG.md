@@ -37,6 +37,19 @@
 - Checkpoint management allows interrupted training to resume.
 - Training from scratch requires substantially more language data than adapting pretrained models.
 
+### ResearchGPT v3 — Recorded Training Results
+
+- Completed 1,000 recorded GPU training steps.
+- Processed approximately 8.19 million token positions.
+- Achieved a training loss of 4.639385.
+- Achieved a best validation loss of 4.709069.
+- Reduced validation loss by 37.29% compared with the initial smoke test.
+- Achieved a validation perplexity of approximately 110.95.
+- Exported the trained model, tokenizer, training history and loss visualization.
+- Prepared local CPU inference.
+
+Extended training remains available for future experiments.
+
 ### Next Milestone
 
 ResearchGPT v4 will explore pretrained language models, transfer learning and parameter-efficient fine-tuning using LoRA.
